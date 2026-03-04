@@ -1,0 +1,25 @@
+@use 'variables';
+.l-panel {
+    margin: variables.$panel-margin;
+    max-height: calc(100vh - 2 * variables.$panel-margin);
+    max-width: 800px;
+    padding: variables.$panel-padding;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    .l-panel_header {
+        height: 100px;
+        h1 {
+            font-size: 3rem;
+        }
+    }
+    .l-panel_img {
+        width: 90%;
+        max-height: 400px;
+    }
+    .l-panel_button_area {
+        height: 200px;
+    }
+}

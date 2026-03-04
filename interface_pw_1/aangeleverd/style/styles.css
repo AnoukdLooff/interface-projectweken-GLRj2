@@ -1,0 +1,42 @@
+body {
+    background-color: rgb(169, 169, 169);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.filters{
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.jaarFilter {
+    display: flex;
+    gap: 10px;
+}
+
+.jaarLatenZien {
+    padding: 0;
+    margin: 0;
+}
+
+.memeTegels{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.tegel {
+    background-color: rgb(240, 240, 240);
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+    padding: 10px;
+}
+
+.tegel img {
+    justify-self: center;
+}

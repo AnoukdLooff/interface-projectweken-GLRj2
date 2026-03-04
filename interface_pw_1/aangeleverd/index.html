@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meme Archive Browser</title>
+    <script type="module" src="./scripts/allesSamen.js" defer></script>
+    <link rel="stylesheet" href="style/styles.css">
+</head>
+<body>
+    <h1>Memes</h1>
+    <div class="filters">
+        <div class="jaarFilter"><input type="range" min="2000" max="2025" value="2000" class="slider" id="filterJaarInput"><div class="jaarLatenZien" id="jaarLatenZien"></div></div>
+        <div class="categorieFilter">
+            <select name="categorieen" id="categorie">            
+            <option value="all">Alles</option>
+            <option value="animal">Dier</option>
+            <option value="relationship">Relatie</option>
+            <option value="animation">Animatie</option>
+            <option value="reaction">Reactie</option>
+            <option value="music">Muziek</option>
+            <option value="humor">Humor</option>
+            <option value="concept">Concept</option>
+        </select></div>
+    </div>
+    <section class="memeTegels" id="memeTegels">
+
+    </section>
+</body>
+</html>

@@ -1,0 +1,21 @@
+@use 'variables';
+.btn {
+    padding: variables.$btn-padding;
+    margin: variables.$btn-margin;
+    font-size: xx-large;
+    border: 1px variables.$border-color solid; 
+    border-radius: variables.$global-border-radius;
+    color: variables.$text-color;
+}
+.btn--primary {
+    background-color: variables.$btn-primary-color;
+    &:hover {
+        background-color: variables.$btn-primary-hover;
+    }
+}
+.btn--secondary {
+    background-color: variables.$btn-secondary-color;
+    &:hover {
+        background-color: variables.$btn-secondary-hover;
+    }
+}

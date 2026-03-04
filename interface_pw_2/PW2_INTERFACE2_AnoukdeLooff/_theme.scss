@@ -1,0 +1,15 @@
+@use 'variables';
+body {
+    background-color: variables.$main-bg-color;
+    color: variables.$text-color;
+}
+
+.panel {
+    background-color: variables.$panel-bg-color;
+    border: 2px variables.$border-color solid;
+    border-radius: variables.$global-border-radius;
+    .panel_img {
+        border: 2px variables.$border-color solid;
+        border-radius: variables.$global-border-radius;
+    }
+}
